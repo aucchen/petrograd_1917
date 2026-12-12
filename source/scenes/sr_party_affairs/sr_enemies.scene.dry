@@ -27,7 +27,7 @@ Attacking counterrevolutionary forces is popular among all factions of the SRs.
 title: The Kadets and other bourgeois parties.
 on-arrival: sr_k_relation -= 8; left_sr_dissent -= 4; left_sr_strength += 5*(1-sr_dissent); right_sr_dissent += 4; b_sr_relation += 5*(1-sr_dissent); soviet_cooperation -= 0.05;
 
-Attacking the Kadets is popular among the Left-SRs, but it might implede the cooperation between the Soviet and the Provisional Government.
+Attacking the Kadets is popular among the Left-SRs, but it might impede the cooperation between the Soviet and the Provisional Government.
 
 @bolsheviks
 title: Bolsheviks and anarchists, who seek to subvert the revolution from within.

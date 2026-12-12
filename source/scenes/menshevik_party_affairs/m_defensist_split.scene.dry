@@ -9,7 +9,9 @@ Q.m_war_policy = 2;
 Q.parties.push('defensist');
 Q.soviet_parties.push('defensist');
 Q.garrison_parties.push('defensist');
+Q.garrison_defensist_loyalty = Q.garrison_m_loyalty/2;
 Q.workers_militia_parties.push('defensist');
+Q.workers_militia_defensist_loyalty = Q.workers_militia_m_loyalty/2;
 
 Q.m_k_relation -= 8;
 

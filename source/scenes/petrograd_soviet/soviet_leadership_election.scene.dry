@@ -348,9 +348,9 @@ Can we switch our party's alignment on the defensist-internationalist axis?
 @m_switch_defensist
 title: Switch to a defensist position.
 view-if: player_party = "m" and m_leadership = 1
-choose-if: m_internationalist_strength <= m_defensist_strength
+choose-if: internationalist_strength <= defensist_strength
 unavailable-subtitle: The defensists are not strong enough.
-on-arrival: m_leadership = 0; m_internationalist_dissent += 20; m_defensist_dissent -= 10; m_defensist_strength += 10
+on-arrival: m_leadership = 0; internationalist_dissent += 20; defensist_dissent -= 10; defensist_strength += 10
 
 We have switched our party to a defensist position.
 
@@ -360,7 +360,7 @@ We have switched our party to a defensist position.
 title: Switch to a nonaligned position.
 subtitle: We will not participate in either coalition.
 view-if: player_party = "m"
-on-arrival:  m_internationalist_dissent += 10 if m_leadership = 1; m_defensist_dissent += 10 if m_leadership = 0; internationalist_bloc -= m_soviet if m_leadership = 1; defensist_bloc -= m_soviet if m_leadership = 0; m_independent = 1
+on-arrival:  internationalist_dissent += 10 if m_leadership = 1; defensist_dissent += 10 if m_leadership = 0; internationalist_bloc -= m_soviet if m_leadership = 1; defensist_bloc -= m_soviet if m_leadership = 0; m_independent = 1
 
 We have switched to a non-aligned position.
 
@@ -369,9 +369,9 @@ We have switched to a non-aligned position.
 @m_switch_internationalist
 title: Switch to an internationalist position.
 view-if: player_party = "m" and m_leadership = 0
-choose-if: m_internationalist_strength >= m_defensist_strength
+choose-if: internationalist_strength >= defensist_strength
 unavailable-subtitle: The internationalists are not strong enough.
-on-arrival: m_leadership = 1; m_internationalist_strength += 10; m_internationalist_dissent -= 10; m_defensist_dissent += 20;
+on-arrival: m_leadership = 1; internationalist_strength += 10; internationalist_dissent -= 10; defensist_dissent += 20;
 go-to: m_defensist_split if m_defensist_dissent > 50
 
 We have switched our party to an internationalist position.

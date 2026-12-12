@@ -90,10 +90,10 @@ Avksentiev has been added as an advisor.
 
 @add_zenzinov
 title: Vladimir Zenzinov
-subtitle: A Menshevik member of the Duma.
+subtitle: A Right-SR leader.
 view-if: zenzinov_advisor = 0 and sr_n_advisors < max_advisors and right_sr_split = 0 and zenzinov_available = 0
 on-arrival: zenzinov_advisor = 1; sr_n_advisors += 1; 
-tags: sr_advisor, right_sr
+#tags: sr_advisor, right_sr
 go-to: advisor_menu
 
 Vladimir Zenzinov has been added as an advisor.

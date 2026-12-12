@@ -72,7 +72,7 @@ Chair: [+ soviet_chair +] ([+ soviet_chair_party +])
 
 Executive committee: [? if m_in_exco: Mensheviks, ?] [? if sr_in_exco: SRs ?] [? if b_in_exco: Bolsheviks ?]
 
-Overal composition:
+Overall composition:
 
 Mensheviks: [+ m_soviet +] %
 
@@ -272,7 +272,7 @@ go-to: menu
 
 **Other parties:**
 
-**Popular Socialists** and **Trudoviks** ware rooted in the same *narodist* ideology as the SRs, but argued for a non-revolutionary path to socialism. Alexander Kerensky is the most well-known Trudovik.
+**Popular Socialists** and **Trudoviks** were rooted in the same *narodist* ideology as the SRs, but argued for a non-revolutionary path to socialism. Alexander Kerensky is the most well-known Trudovik.
 
 **Conservatives** have been largely marginalized since the February Revolution. The **Octobrists** are a conservative-liberal faction that supports constitutional monarchy. Much more radical were the **Union of the Russian People** and the **Black Hundreds**, extremist nationalist and antisemitic groups that were suppressed following the February Revolution.
 
@@ -356,6 +356,7 @@ Mensheviks: [+ garrison_m_loyalty : strength +], Bolsheviks: [+ garrison_b_loyal
 
 @factions
 go-to: factions_b if player_party = "b"; factions_k if player_party = "k"; factions_m if player_party = "m"; factions_sr if player_party = "sr"
+view-if: started
 
 @factions_b
 go-to: menu

@@ -132,7 +132,7 @@ Chair: [+ soviet_chair +] ([+ soviet_chair_party +])
 
 Executive committee: [+ exco_parties_str +]
 
-Overal composition:
+Overall composition:
 Mensheviks: [+ m_soviet +]%
 Bolsheviks: [+ b_soviet +]%
 SRs: [+ sr_soviet +]%

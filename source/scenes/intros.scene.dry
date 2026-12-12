@@ -195,7 +195,7 @@ go-to: intro_menu
 on-arrival: defensist_strength += m_support_change; internationalist_dissent += 8
 subtitle: Support waging a war of defense until a just peace can be reached.
 
-Th Defensists are currently a majority of our party.
+The Defensists are currently a majority of our party.
 
 @war_sr
 

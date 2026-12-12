@@ -7,7 +7,8 @@ Q.m_leadership = 0;
 Q.parties.push('internationalist');
 Q.soviet_parties.push('internationalist');
 Q.garrison_parties.push('internationalist');
-Q.workers_milita_parties.push('internationalist');
+Q.workers_militia_parties.push('internationalist');
+Q.workers_militia_internationalist_loyalty = Q.workers_militia_m_loyalty/2;
 
 Q.m_b_relation -= 8;
 
